@@ -51,6 +51,7 @@ He has published more than ten papers at top-tier international database confere
 <div class="news-container">
   <div class="news-scroll">
   <ul>
+    <li><strong>[Dec. 2026]</strong> One paper about <a href="#polyfail">graph spectral filters</a> is accepted to <a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a>. Congratulations! 🎉🎉🎉</li>
     <li><strong>[Sep. 28, 2026]</strong> <a href="#weavedata">WeaveData</a>, our first exploration of self-critique and self-evolving LLM plans, is now available on <a href="https://arxiv.org/abs/2609.34764">arXiv</a> and delivers strong performance in multimodal data analysis. 🎉🎉🎉</li>
     <li><strong>[Sep. 23, 2026]</strong> Selected as an awardee of the 2026 CCF Outstanding Doctoral Dissertation Award Program (nominated by the CCF Technical Committee on Databases). Congratulations! 🎉🎉🎉</li>
     <li><strong>[Sep. 17, 2026]</strong> Received the Excellent Doctoral Dissertation Award of East China Normal University. Congratulations! 🎉🎉🎉</li>

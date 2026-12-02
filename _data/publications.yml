@@ -1,4 +1,26 @@
 main:
+  - title: "When Polynomial Filters Fail: A Root-Exponential Rational–Polynomial Separation on Finite Graph Spectra"
+    authors: "Wei Cao, Rachid Hedjam, Jun-Peng Zhu, Bessam Abdulrazak"
+    corresponding_authors: ["Jun-Peng Zhu"]
+    notes: "CCF-A"
+    abstract: "Polynomial spectral filters are the standard building block of spectral graph neural networks: virtually all modern variants differ only in the choice of polynomial basis, on the implicit assumption that a moderate-degree polynomial fits whatever spectral response a task requires. We prove that this assumption fails on sharp responses. The failure is classical on the interval (Newman, Stahl), and we establish it on finite graph spectra. On explicit graph families whose spectra are dense near a response kink (non-differentiable point), every polynomial filter with B parameters incurs error Ω(1/B) while rational filters of the same budget achieve O(e^{-c√B}), a two-sided root-exponential separation in the fixed-budget K≪N regime. At experimental budgets the separation is certified pointwise by exact linear programs over the polynomial class, which use only each graph's own spectrum and are independent of the theorem's constants. We make that rational class trainable as a filter head, a stable pole–residue module that replaces the polynomial response of existing backbones (GPR-GNN, BernNet) while leaving every other setting intact and trains end-to-end without eigendecomposition via shifted sparse solves. We position it as the constructive half of the theorem and as a tool for tasks diagnosed as sharp. On controlled sharp-band tasks, with both outcomes predicted in advance, the rational head holds a near-perfect AUC while polynomial hosts with the same budget collapse by 11.9 to 16.7 AUC points over ten seeds. The size of the gap follows the exact polynomial limit. On standard heterophilous benchmarks, where optimal responses are smooth, the head matches its hosts rather than beating them, with best-to-runner-up gaps within 0.002 per column and results scattering both ways across an eleven-dataset extension."
+    bibtex: |
+      @inproceedings{cao2027polynomial,
+        title={When Polynomial Filters Fail: A Root-Exponential Rational--Polynomial Separation on Finite Graph Spectra},
+        author={Cao, Wei and Hedjam, Rachid and Zhu, Jun-Peng and Abdulrazak, Bessam},
+        booktitle={Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)},
+        year={2027}
+      }
+    image: ./assets/img/polyfail.png
+    conference_short: AAAI
+    id: polyfail
+    conference: The 41st AAAI Conference on Artificial Intelligence (AAAI), 2027
+    pdf: https://openreview.net/pdf?id=mnjTH14yRO
+    selected: true
+    labels: ["Deep Learning", "Graph Neural Networks"]
+    year: 20270216  # AAAI-27, Feb. 16-23, 2027, Montréal, Canada
+    under_review: false
+
   - title: "WeaveData: A Multimodal Data Analysis System with Self-Critiquing and Self-Evolving LLM Plans"
     authors: "Min Jia, Shihao Zhou, Jun-Peng Zhu, Peng Cai, Kai Xu, Chao Zhang, Li Li, Aoying Zhou, Heng Long, Qiu Cui, Liu Tang, Qi Liu"
     conference_short: arXiv
